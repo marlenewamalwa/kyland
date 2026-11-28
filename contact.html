@@ -71,12 +71,35 @@ footer{background:var(--red);color:var(--on-red);padding:28px 0;font-size:.92rem
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media (max-width:860px){.nav>.btn{display:none}nav ul{gap:18px}.hero .wrap,.about,.services,.why,.cred,.contact{grid-template-columns:1fr}.diamonds{max-width:300px}section{padding:64px 0}.contact{gap:40px}.about{gap:40px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.brand img{height:52px;width:auto;display:block}
+.d3 img{transform:rotate(-45deg);width:72%;max-width:none;height:auto}
+.d3{overflow:visible}
+.menu-btn{display:none;width:48px;height:48px;border:1px solid var(--line);background:var(--bg);border-radius:2px;cursor:pointer;padding:0;align-items:center;justify-content:center;flex-direction:column;gap:5px}
+.menu-btn span{display:block;width:22px;height:2px;background:var(--ink);transition:transform .2s,opacity .2s}
+header.open .menu-btn span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+header.open .menu-btn span:nth-child(2){opacity:0}
+header.open .menu-btn span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+nav .m-only{display:none}
+@media (max-width:860px){
+.menu-btn{display:flex}
+header .wrap.nav{position:relative}
+nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 24px 24px;box-shadow:0 12px 24px rgba(0,0,0,.08)}
+header.open nav{display:block}
+nav ul{flex-direction:column;gap:0}
+nav li a{display:block;padding:16px 0;font-size:1.15rem;border-bottom:1px solid var(--line)}
+nav .m-only{display:block;margin-top:20px}
+nav .m-only a{border:0;background:var(--red);color:var(--on-red);text-align:center;padding:14px;font-weight:600}
+.brand img{height:44px}
+.d3 img{width:72%}
+}
 </style>
 </head>
 <body>
 <header><div class="wrap nav">
-  <a class="brand" href="index.html"><i></i>Kyland Logistics</a>
-  <nav aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="contact.html" aria-current="page">Contact us</a></li></ul></nav>
+  <a class="brand" href="index.html" aria-label="Kyland Logistics Limited, home"><img src="logo.jpg" alt="Kyland Logistics Limited" width="209" height="169"></a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mainnav" aria-label="Menu"><span></span><span></span><span></span></button>
+  <nav id="mainnav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="contact.html" aria-current="page">Contact us</a></li><li class="m-only"><a href="contact.html">Request a quote</a></li></ul></nav>
   <a class="btn" href="contact.html">Request a quote</a>
 </div></header>
 <main id="top">
@@ -102,6 +125,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <footer><div class="wrap"><span>© 2026 Kyland Logistics Limited. All rights reserved.</span><span>Company No. PVT/2016/019499</span></div></footer>
 <script>
+(function(){var h=document.querySelector("header"),b=h.querySelector(".menu-btn");
+function set(o){h.classList.toggle("open",o);b.setAttribute("aria-expanded",o)}
+b.addEventListener("click",function(){set(!h.classList.contains("open"))});
+h.querySelectorAll("nav a").forEach(function(a){a.addEventListener("click",function(){set(false)})});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")set(false)});
+window.addEventListener("resize",function(){if(innerWidth>860)set(false)});})();
+
 document.getElementById("f").addEventListener("submit",function(e){
   e.preventDefault();
   var d=new FormData(e.target);
