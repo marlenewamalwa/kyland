@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kyland Logistics Limited | Supplies, Construction & Logistics in Mombasa</title>
+<meta name="description" content="Kyland Logistics Limited, Mombasa: general supplies, construction and logistics services across Kenya.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffffff;--surface:#f7f3f1;--ink:#26201f;--muted:#6b5f5c;--red:#b72f2f;--salmon:#cf6b66;--line:#e0d3cd;--on-red:#fff;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+nav a[aria-current="page"]{color:var(--red);font-weight:600}
+html{scroll-padding-top:calc(72px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 "Work Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.12;margin:0;font-weight:700}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.brand{font-family:Fraunces,serif;font-weight:700;font-size:1.35rem;text-decoration:none;display:flex;align-items:center;gap:10px}
+.brand i{width:20px;height:20px;background:var(--red);transform:rotate(45deg);display:inline-block}
+nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0;font-size:.95rem;font-weight:500}
+nav a{text-decoration:none;color:var(--muted)}nav a:hover{color:var(--red)}
+.btn{display:inline-block;background:var(--red);color:var(--on-red);padding:13px 26px;font-weight:600;text-decoration:none;border:0;border-radius:2px;font:600 1rem "Work Sans",sans-serif;cursor:pointer}
+.btn.alt{background:none;color:var(--ink);border:2px solid var(--ink);padding:11px 24px}
+section{padding:88px 0}
+.hero{padding:72px 0 96px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+h1{font-size:clamp(2.4rem,5.4vw,4.1rem);letter-spacing:-.02em}
+.lead{font-size:1.2rem;color:var(--muted);max-width:34em;margin:24px 0 32px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.diamonds{position:relative;aspect-ratio:1;max-width:420px;width:100%;justify-self:center}
+.diamonds span{position:absolute;transform:rotate(45deg)}
+.d1{inset:14% 14%;background:var(--red)}
+.d2{width:34%;height:34%;right:2%;top:12%;background:var(--salmon)}
+.d3{inset:28% 28%;background:var(--bg);display:grid;place-items:center}
+.d3 b{transform:rotate(-45deg);font:italic 700 4.2rem Fraunces,serif;color:var(--red)}
+.d4{width:14%;height:14%;left:4%;bottom:30%;background:var(--red);border-radius:50%}
+.stats{display:flex;gap:40px;flex-wrap:wrap;margin-top:48px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
+.stats strong{display:block;font:700 1.5rem Fraunces,serif;color:var(--ink)}
+h2{font-size:clamp(1.9rem,3.6vw,2.7rem);margin-bottom:20px}
+.sub{color:var(--muted);max-width:40em;margin:0 0 48px}
+.alt-bg{background:var(--surface)}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+.about p{max-width:36em}
+.mv{display:grid;gap:28px}
+.mv h3{font-size:1.25rem;margin-bottom:6px;color:var(--red)}
+.mv p{margin:0}
+.services{display:grid;grid-template-columns:repeat(2,1fr);gap:0 56px}
+.svc{padding:28px 0;border-top:2px solid var(--ink)}
+.svc h3{font-size:1.3rem;margin-bottom:8px}
+.svc p{margin:0;color:var(--muted)}
+.why{display:grid;grid-template-columns:repeat(2,1fr);gap:32px 56px}
+.why h3{font-size:1.15rem;margin-bottom:6px}.why p{margin:0;color:var(--muted)}
+.why div{padding-left:20px;border-left:4px solid var(--salmon)}
+.cred{display:grid;grid-template-columns:repeat(2,1fr);gap:0 56px;list-style:none;padding:0;margin:0}
+.cred li{padding:16px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:16px}
+.cred span{color:var(--muted);text-align:right}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+address{font-style:normal}
+address p{margin:0 0 14px}
+address b{display:block;font-weight:600}
+form{display:grid;gap:14px}
+label{font-weight:500;font-size:.95rem;display:grid;gap:6px}
+input,textarea{font:inherit;padding:12px 14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:2px;width:100%}
+footer{background:var(--red);color:var(--on-red);padding:28px 0;font-size:.92rem}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (max-width:860px){.nav>.btn{display:none}nav ul{gap:18px}.hero .wrap,.about,.services,.why,.cred,.contact{grid-template-columns:1fr}.diamonds{max-width:300px}section{padding:64px 0}.contact{gap:40px}.about{gap:40px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="index.html"><i></i>Kyland Logistics</a>
+  <nav aria-label="Main"><ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact us</a></li></ul></nav>
+  <a class="btn" href="contact.html">Request a quote</a>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>Supplies, construction and logistics, delivered across Kenya.</h1>
+    <p class="lead">Kyland Logistics Limited is a Mombasa company that sources, builds and moves what your business needs, so you deal with one supplier instead of many.</p>
+    <div class="cta"><a class="btn" href="contact.html">Request a quote</a><a class="btn alt" href="#services">See our services</a></div>
+    <div class="stats">
+      <div><strong>2016</strong>Incorporated</div>
+      <div><strong>12</strong>Services</div>
+      <div><strong>NCA 8 &amp; NCA 5</strong>Registered contractor</div>
+    </div>
+  </div>
+  <div class="diamonds" aria-hidden="true"><span class="d1"></span><span class="d2"></span><span class="d3"><b>K</b></span><span class="d4"></span></div>
+</div></section>
+<section id="services"><div class="wrap">
+  <h2>What we do</h2>
+  <p class="sub">Twelve services, one team. Tell us what you need and we will handle sourcing, delivery and, where relevant, installation.</p>
+  <div class="services">
+    <div class="svc"><h3>Logistics</h3><p>Transportation, warehousing, distribution and supply chain management, with route planning, shipment tracking and real-time updates.</p></div>
+    <div class="svc"><h3>Office supplies</h3><p>Stationery, computer accessories, printer cartridges and ergonomic office furniture, delivered on schedule.</p></div>
+    <div class="svc"><h3>Printing and branding</h3><p>Banners, brochures, business cards, promotional merchandise and branded materials, plus printing machines, ink and paper.</p></div>
+    <div class="svc"><h3>General hardware</h3><p>Bolts and nuts, pipes and fittings, flanges, gaskets, bearings and seals for construction, manufacturing and maintenance.</p></div>
+    <div class="svc"><h3>Auto parts</h3><p>Engine components, electrical parts, brakes, filters and more for a wide range of vehicles.</p></div>
+    <div class="svc"><h3>Uniforms and clothing</h3><p>Corporate, hospitality, healthcare and workwear in a range of styles and sizes, with customisation.</p></div>
+    <div class="svc"><h3>Cleaning products</h3><p>Cleaning chemicals, detergents, disinfectants and janitorial supplies.</p></div>
+    <div class="svc"><h3>Office relocation and moving</h3><p>Planning, packing, transport and setup at your new premises, with minimal downtime for your business.</p></div>
+    <div class="svc"><h3>Construction materials</h3><p>Cement, bricks, steel, timber, roofing materials, plumbing supplies and more.</p></div>
+    <div class="svc"><h3>Contracting and trading</h3><p>Project management and construction for commercial, residential and industrial projects, alongside general trading.</p></div>
+    <div class="svc"><h3>Electrical supply and installation</h3><p>Wiring, switches, lighting, electrical panels and installation by skilled electricians, to industry standards.</p></div>
+    <div class="svc"><h3>Cleaning and landscaping</h3><p>Scheduled commercial cleaning, floor care and window washing, plus garden design, lawn care and grounds maintenance.</p></div>
+  </div>
+</div></section>
+<section id="why" class="alt-bg"><div class="wrap">
+  <h2>Why choose Kyland</h2>
+  <p class="sub">What you can expect when you work with us.</p>
+  <div class="why">
+    <div><h3>Extensive expertise</h3><p>Deep knowledge across general supplies, construction and logistics.</p></div>
+    <div><h3>Customer focus</h3><p>We take time to understand your requirements and tailor the solution.</p></div>
+    <div><h3>Quality and reliability</h3><p>Products and services come from trusted suppliers and meet your expectations.</p></div>
+    <div><h3>Efficient supply chain</h3><p>Orders are processed promptly and delivered on time.</p></div>
+    <div><h3>Professional team</h3><p>From project management to logistics coordination, experienced people run your job.</p></div>
+    <div><h3>One-stop solution</h3><p>Supplies, construction and logistics under one roof, without juggling vendors.</p></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Kyland Logistics Limited. All rights reserved.</span><span>Company No. PVT/2016/019499</span></div></footer>
+</body>
+</html>
